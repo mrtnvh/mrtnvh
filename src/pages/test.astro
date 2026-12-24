@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import FitToWidth from '../components/FitToWidth.astro';
+---
+
+<Base>
+  <div class="page">
+    <FitToWidth class="text-with-variable-font-width display-1">Text with</FitToWidth>
+    <FitToWidth class="text-with-variable-font-width display-1">variable font-weight</FitToWidth>
+
+    <!-- <form id="form">
+      <input id="font_width" name="font_width" type="range" min="0" max="1000" />
+      <output name="font_width_result" for="font_width">1</output>
+    </form> -->
+  </div>
+</Base>
+
+<style is:inline>
+  :root {
+    --typography-display-font-family: 'Fit-VF';
+    --typography-display-font-weight-base: 50; /* Although we want to use variable weights, let's set a base font-weight */
+    --typography-display-font-style-base: normal;
+  }
+
+  .page {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    text-align: center;
+    container-type: inline-size;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .text-with-variable-font-width {
+    --calculated-ratio: pow(2, 10cqi);
+    --calculated: tan(atan2(var(--calculated-ratio), 1px));
+
+    font-stretch: calc(1% * var(--calculated));
+    line-height: 1ex;
+    /* stylelint-disable-next-line csstree/validator, property-no-unknown */
+    text-box: trim-both ex alphabetic;
+    text-align: center;
+    inline-size: 100%;
+  }
+</style>
+
+<script is:inline type="module">
+  // const form = document.getElementById('form');
+  // const fontWidth = form.elements['font_width'];
+  // const result = form.elements['font_width_result'];
+
+  // function updateResult() {
+  //   result.value = fontWidth.valueAsNumber;
+
+  //   document.documentElement.style.setProperty('--font-width-percentage-unitless', fontWidth.valueAsNumber);
+  // }
+
+  // form.addEventListener('input', updateResult);
+
+  // updateResult();
+</script>

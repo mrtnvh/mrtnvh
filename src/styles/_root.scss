@@ -1,5 +1,7 @@
+@use 'mixins/typography';
+
 html {
-  font-size: var(--font-size-base);
+  font-size: 100%;
   box-sizing: border-box;
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
@@ -7,26 +9,14 @@ html {
   scroll-padding-block-start: calc(var(--space) * 2);
 }
 
-*,
-*::before,
-*::after {
-  box-sizing: inherit;
-}
-
 body {
+  @include typography.font(body);
   font-size: var(--font-size-base);
-  font-family: var(--font-family-base);
   color: var(--foreground-color);
-  background: var(--background-color);
-  background-image: linear-gradient(
-      180deg,
-      oklch(from var(--background-color) l c h / 0) 100dvh,
-      var(--background-color) 125dvh
-    ),
-    var(--background-image);
-  background-repeat: no-repeat, no-repeat;
-  background-position: 0 0;
-  background-size: auto 125dvh;
+  background-color: var(--background-color);
+  background-image: var(--background-image);
+  background-size: 36rem;
+  background-repeat: repeat;
   margin: 0;
   padding: 0;
   line-height: var(--line-height);

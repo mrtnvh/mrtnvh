@@ -1,14 +1,13 @@
 ---
 import { ClientRouter } from 'astro:transitions';
 import { Head } from 'astro-capo';
-import spaceGroteskVariableWoff2 from '@fontsource-variable/space-grotesk/files/space-grotesk-latin-wght-normal.woff2?url';
 
 import Seo from '../components/Seo.astro';
 import Header from '../components/App/Header.astro';
 import Footer from '../components/App/Footer.astro';
 import SvgSprite from '../components/SvgSprite.astro';
 
-import '../styles/app.css';
+import '../styles/app.scss';
 
 interface BaseLayoutProps {
   content: any;
@@ -38,8 +37,7 @@ const { content, preloads, frontmatter } = Astro.props as BaseLayoutProps;
     <meta http-equiv="Accept-CH" content="DPR, Viewport-Width, Width" />
     <meta name="apple-mobile-web-app-title" content="mrtnvh" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="theme-color" content="#000000" />
-    <link rel="preload" as="font" type="font/woff2" href={spaceGroteskVariableWoff2} crossorigin="anonymous" />
+    <meta name="theme-color" content="#313131" />
     <ClientRouter />
   </Head>
 
@@ -102,7 +100,6 @@ const { content, preloads, frontmatter } = Astro.props as BaseLayoutProps;
         display: flex;
         flex-direction: column;
         overflow-x: hidden;
-        max-inline-size: var(--layout-max-inline-size);
         margin-inline: auto;
       }
 

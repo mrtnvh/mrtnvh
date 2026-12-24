@@ -4,7 +4,12 @@ const { class: className } = Astro.props;
 ---
 
 <span class:list={[className, 'text-fit']}>
-  <span><span><slot /></span></span>
+  <span>
+    <span class="text-fit">
+      <span><span><slot /></span></span>
+      <span aria-hidden="true"><slot /></span>
+    </span>
+  </span>
   <span aria-hidden="true"><slot /></span>
 </span>
 

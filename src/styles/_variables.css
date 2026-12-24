@@ -2,13 +2,13 @@
   /**
   * Colors
   */
-  --dark: oklch(0% 0 1deg);
-  --light: oklch(100% 0 0deg);
+  --dark: oklch(0.252 0 0deg);
+  --light: oklch(0.8975 0 0deg);
 
   /* Light Theme */
   --foreground-color: var(--dark);
   --background-color: var(--light);
-  --background-image: url('https://res.cloudinary.com/mrtnvh/image/upload/f_auto,q_auto/e_unsharp_mask:500/e_brightness:-70/e_negate/t_noise/mrtnvh.com/qkyp7kk442gn5xvn7w0h.jpg');
+  --background-image: url('/images/background-light.svg');
   --astro-code-color-text: var(--foreground-color);
   --astro-code-color-background: var(--background-color);
   --astro-code-token-constant: rgb(5, 80, 174);
@@ -59,8 +59,6 @@
   --font-size-4xl: var(--step-5);
   --font-size-5xl: var(--step-6);
   --font-size-7xl: var(--step-7);
-  --font-family-base: 'Space Grotesk Variable', helvetica, system-ui;
-  --font-weight-normal: 400;
 
   /* Line height */
   --line-height-lg: 1.953;
@@ -77,18 +75,12 @@
   --headings-margin-block-start: 0;
   --headings-margin-block-end: var(--space);
 
-  /* Display */
-  --display-font-family: humane, 'Space Grotesk Variable', helvetica, system-ui;
-
-  /* Code */
-  --mono-font-family: 'Monospace Argon', 'Courier New', monospace;
-
   /**
   * Strokes
   */
   --stroke-inner-color: transparent;
-  --stroke-width: 1px;
-  --stroke-color: oklch(from var(--foreground-color) l c h / 0.25);
+  --stroke-width: 5px;
+  --stroke-color: var(--foreground-color);
 
   /**
   * Animations
@@ -122,7 +114,9 @@
   @media (prefers-color-scheme: dark) {
     --foreground-color: var(--light);
     --background-color: var(--dark);
-    --background-image: url('https://res.cloudinary.com/mrtnvh/image/upload/f_auto,q_auto/e_unsharp_mask:500/e_brightness:-70/t_noise/mrtnvh.com/qkyp7kk442gn5xvn7w0h.jpg');
+    --background-image: url('/images/background-dark.svg');
+
+    /* --background-image: url('https://res.cloudinary.com/mrtnvh/image/upload/f_auto,q_auto/e_unsharp_mask:500/e_brightness:-70/t_noise/mrtnvh.com/qkyp7kk442gn5xvn7w0h.jpg'); */
     --astro-code-token-constant: rgb(121, 192, 255);
     --astro-code-token-string: rgb(165, 214, 255);
     --astro-code-token-comment: rgb(139, 148, 158);

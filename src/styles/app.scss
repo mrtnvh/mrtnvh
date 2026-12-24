@@ -1,9 +1,7 @@
-@import '@fontsource/monaspace-argon' layer(fonts);
-@import '@fontsource-variable/space-grotesk' layer(fonts);
-@import './_fonts.css' layer(fonts);
+@import './_fonts.scss' layer(fonts);
 @import './_variables.css' layer(variables);
-@import './_root.css' layer(root);
-@import './_type.css' layer(type);
+@import './_root.scss' layer(root);
+@import './_type.scss' layer(type);
 @import './_table.css' layer(table);
 @import './_link.css' layer(link);
 @import './_media.css' layer(media);

@@ -1,0 +1,106 @@
+/*
+ * Soehne
+ * https://klim.co.nz/collections/soehne/
+ * Used as body font
+ */
+
+:root {
+  --typography-body-font-family: 'Soehne';
+  --typography-body-font-weight-base: 400;
+  --typography-body-font-weight-bold: 800;
+  --typography-body-font-style-base: normal;
+  --typography-body-font-style-italic: italic;
+}
+
+@font-face {
+  font-family: 'Soehne';
+  src: url('/fonts/test-soehne/test-soehne-buch.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Soehne';
+  src: url('/fonts/test-soehne/test-soehne-buch-kursiv.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Soehne';
+  src: url('/fonts/test-soehne/test-soehne-fett.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*
+ * Soehne Breit
+ * https://klim.co.nz/collections/soehne/
+ * Used as alternative font for a.o. metadata, navigation, etc.
+ */
+
+:root {
+  --typography-alt-font-family: 'Soehne Breit';
+  --typography-alt-font-weight-base: 600;
+  --typography-alt-font-style-base: normal;
+}
+
+@font-face {
+  font-family: 'Soehne Breit';
+  src: url('/fonts/test-soehne-breit/test-soehne-breit-halbfett.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*
+ * Soehne Mono
+ * https://klim.co.nz/collections/soehne/
+ * Used for code font
+ */
+
+:root {
+  --typography-mono-font-family: 'Soehne Mono';
+  --typography-mono-font-weight-base: 500;
+  --typography-mono-font-style-base: normal;
+  --typography-mono-font-style-italic: italic;
+}
+
+@font-face {
+  font-family: 'Soehne Mono';
+  src: url('/fonts/test-soehne-mono/test-soehne-mono-kraftig-kursiv.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Soehne Mono';
+  src: url('/fonts/test-soehne-mono/test-soehne-mono-kraftig.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*
+ * Fit
+ * https://djr.com/fit
+ * Used as display font
+ */
+
+:root {
+  --typography-display-font-family: 'Fit-VF';
+  --typography-display-font-weight-base: 50; /* Although we want to use variable weights, let's set a base font-weight */
+  --typography-display-font-style-base: normal;
+}
+
+@font-face {
+  src: url('/fonts/fit-testing/FitVariable-VF-Testing.woff2') format('woff2');
+  font-family: 'Fit-VF';
+  font-style: normal;
+  font-weight: normal;
+  font-display: block;
+}

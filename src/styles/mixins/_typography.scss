@@ -1,0 +1,5 @@
+@mixin font($type: body, $weight: base, $style: base) {
+  font-family: var(--typography-#{$type}-font-family);
+  font-weight: var(--typography-#{$type}-font-weight-#{$weight});
+  font-style: var(--typography-#{$type}-font-style-#{$style});
+}
