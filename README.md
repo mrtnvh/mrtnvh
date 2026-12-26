@@ -1,7 +1,29 @@
-Hi, I’m Maarten Van Hoof, an enthusiast of all things web.
+# Vite+ Monorepo Starter
 
-By day, I support multiple front-end teams at [Essent](https://essent.nl/) with their Accessibility and Design System challenges.
-By night, I experiment with the Web Platform and pluck strings in [ROYCE](https://roycetheband.com)
+A starter for creating a Vite+ monorepo.
 
-🌐 https://mrtnvh.com
-🐘 https://techhub.social/@mrtnvh
+## Development
+
+- Check everything is ready:
+
+```bash
+vp run ready
+```
+
+- Run the tests:
+
+```bash
+vp run -r test
+```
+
+- Build the monorepo:
+
+```bash
+vp run -r build
+```
+
+- Run the development server:
+
+```bash
+vp run dev
+```
