@@ -1,3 +1,11 @@
-:root {
-	background-color: red;
+@scope (body) to (body) {
+	.background {
+		position: fixed;
+		inline-size: 100vi;
+		block-size: 100vb;
+		inset: 0;
+		z-index: -1;
+		object-fit: cover;
+		object-position: center center;
+	}
 }
